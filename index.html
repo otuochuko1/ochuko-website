@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ochuko — Website Developer</title>
+  <meta name="description" content="Portfolio of Ochuko, a modern website developer crafting fast, responsive, business-ready websites and web applications." />
+  <meta name="theme-color" content="#0357EE" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ochuko Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect width="36" height="36" rx="10" fill="#0357EE"/>
+            <circle cx="17.5" cy="18.5" r="7.5" stroke="#FFFFFF" stroke-width="3.2"/>
+            <circle cx="26" cy="10.5" r="2.8" fill="#6BB1FF"/>
+          </svg>
+        </span>
+        <span class="brand-name">ochuko<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="nav-ghost">GitHub</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Start a project</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#process" class="mobile-link">Process</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="mobile-link">GitHub</a>
+        <a href="#contact" class="btn btn-primary mobile-cta">Start a project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section (Deep Navy Moniepoint-inspired Band) -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-grid-layout">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for freelance &amp; contract work
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m Ochuko.<br />
+            I build websites that<br />
+            <span class="text-gradient">power modern brands.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m a website developer focused on fast, responsive, and reliable digital experiences — built to earn trust, look sharp on every screen, and turn visitors into customers.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              View my work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass btn-lg">Let’s talk</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Key highlights">
+            <div class="stat-item">
+              <strong>Fast</strong>
+              <span>Performance-first builds</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>Responsive</strong>
+              <span>Mobile, tablet &amp; desktop</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>Clean Code</strong>
+              <span>Easy to maintain &amp; scale</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Mockup Card -->
+        <div class="hero-visual" aria-label="Interactive showcase preview">
+          <div class="floating-badge badge-top">
+            <span class="badge-icon badge-icon-green" aria-hidden="true">✓</span>
+            <div>
+              <strong>Site Deployed</strong>
+              <span>Live in 1.2s • SSL Active</span>
+            </div>
+          </div>
+
+          <div class="showcase-card">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser-url">ochuko.dev/preview</div>
+              <span class="browser-live">LIVE</span>
+            </div>
+
+            <div class="showcase-body">
+              <div class="mini-nav">
+                <span class="mini-logo"></span>
+                <div class="mini-links">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="mini-btn"></span>
+              </div>
+
+              <div class="mini-hero">
+                <div class="mini-hero-text">
+                  <span class="mini-pill">Website Developer</span>
+                  <div class="mini-line mini-line-xl"></div>
+                  <div class="mini-line mini-line-lg"></div>
+                  <div class="mini-line mini-line-md"></div>
+                  <div class="mini-cta-group">
+                    <span class="mini-cta-primary"></span>
+                    <span class="mini-cta-secondary"></span>
+                  </div>
+                </div>
+                <div class="mini-metric-panel">
+                  <div class="score-ring" aria-hidden="true">
+                    <span>99</span>
+                  </div>
+                  <div class="score-label">Performance</div>
+                </div>
+              </div>
+
+              <div class="mini-cards-row">
+                <div class="mini-feature-card">
+                  <span class="mini-dot blue"></span>
+                  <strong>UI Engineering</strong>
+                  <span>Pixel-sharp layouts</span>
+                </div>
+                <div class="mini-feature-card">
+                  <span class="mini-dot teal"></span>
+                  <strong>SEO Ready</strong>
+                  <span>Semantic HTML5</span>
+                </div>
+                <div class="mini-feature-card">
+                  <span class="mini-dot navy"></span>
+                  <strong>Responsive</strong>
+                  <span>All viewports</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom">
+            <div class="code-chip" aria-hidden="true">&lt;/&gt;</div>
+            <div>
+              <strong>Clean Architecture</strong>
+              <span>HTML • CSS • JS • React</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools / Stack Strip -->
+    <section class="stack-strip" aria-label="Core technologies">
+      <div class="container stack-inner">
+        <p class="stack-label">Built with modern web tools</p>
+        <div class="stack-list">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Tailwind CSS</span>
+          <span>Git &amp; GitHub</span>
+          <span>Responsive UI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Everything you need to launch with confidence</h2>
+          <p>Simple, dependable web development tailored for businesses, startups, and personal brands.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Business Websites</h3>
+            <p>Clean, high-trust company websites structured to explain your value clearly and bring in real enquiries.</p>
+            <ul class="card-points">
+              <li>Custom responsive layouts</li>
+              <li>Fast loading &amp; SEO basics</li>
+              <li>Clear calls to action</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Web Applications</h3>
+            <p>Interactive dashboards, booking flows, and frontend apps built with clean state management and smooth UX.</p>
+            <ul class="card-points">
+              <li>Reusable UI components</li>
+              <li>Smooth client-side interactions</li>
+              <li>Accessible forms &amp; controls</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20V10"></path>
+                <path d="M18 20V4"></path>
+                <path d="M6 20v-4"></path>
+              </svg>
+            </div>
+            <h3>Landing Pages &amp; Redesigns</h3>
+            <p>Upgrade outdated pages into crisp, modern product launches designed to convert visitors across mobile and desktop.</p>
+            <ul class="card-points">
+              <li>Modern visual refresh</li>
+              <li>Mobile-first spacing</li>
+              <li>Conversion-focused flow</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Speed &amp; Maintenance</h3>
+            <p>Keep your site quick, tidy, and up to date with performance tuning, bug fixes, and GitHub-ready deployment.</p>
+            <ul class="card-points">
+              <li>Core Web Vitals cleanup</li>
+              <li>Cross-browser checks</li>
+              <li>GitHub Pages / Vercel setup</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects-top reveal">
+          <div class="section-head left">
+            <span class="eyebrow">Selected Work</span>
+            <h2>Recent projects &amp; interface builds</h2>
+            <p>A curated look at websites I build. Swap these samples with your live URLs and GitHub repos anytime.</p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="business">Business</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="webapp">Web Apps</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="landing">Landing Pages</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="business">
+            <div class="project-preview preview-fintech">
+              <div class="mock-window">
+                <div class="mock-header">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-fintech-body">
+                  <div class="mock-balance-card">
+                    <small>Monthly Revenue</small>
+                    <strong>₦4,820,500</strong>
+                    <span class="mock-chip">+18.4%</span>
+                  </div>
+                  <div class="mock-bars">
+                    <span style="height: 35%"></span>
+                    <span style="height: 55%"></span>
+                    <span style="height: 45%"></span>
+                    <span style="height: 75%"></span>
+                    <span style="height: 62%"></span>
+                    <span style="height: 92%" class="active"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag">Business</span>
+                <span class="year">2026</span>
+              </div>
+              <h3>KudiPay Business</h3>
+              <p>A sleek fintech marketing site and merchant onboarding experience built for speed and instant clarity.</p>
+              <div class="project-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <button class="link-btn" type="button" data-project="kudipay">Preview details →</button>
+                <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="muted-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="webapp">
+            <div class="project-preview preview-dashboard">
+              <div class="mock-window">
+                <div class="mock-header">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-dash-body">
+                  <div class="mock-sidebar">
+                    <span class="active"></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-row-cards">
+                      <span></span><span></span>
+                    </div>
+                    <div class="mock-table">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag">Web App</span>
+                <span class="year">2026</span>
+              </div>
+              <h3>SwiftLedger Dashboard</h3>
+              <p>Responsive invoice and expense tracking interface featuring instant filtering and clear status indicators.</p>
+              <div class="project-stack">
+                <span>React</span><span>CSS Grid</span><span>REST API</span>
+              </div>
+              <div class="project-actions">
+                <button class="link-btn" type="button" data-project="swiftledger">Preview details →</button>
+                <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="muted-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="landing">
+            <div class="project-preview preview-landing">
+              <div class="mock-window light">
+                <div class="mock-header">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-landing-body">
+                  <span class="mock-pill-blue">New Launch</span>
+                  <div class="mock-headline"></div>
+                  <div class="mock-sub"></div>
+                  <div class="mock-btn-row">
+                    <span class="primary"></span>
+                    <span class="outline"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag">Landing Page</span>
+                <span class="year">2026</span>
+              </div>
+              <h3>Zuri Logistics</h3>
+              <p>High-converting launch page for a same-day delivery brand with route pricing cards and quick quote form.</p>
+              <div class="project-stack">
+                <span>HTML5</span><span>Modern CSS</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <button class="link-btn" type="button" data-project="zuri">Preview details →</button>
+                <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="muted-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="business">
+            <div class="project-preview preview-agency">
+              <div class="mock-window dark">
+                <div class="mock-header">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-agency-body">
+                  <div class="mock-grid-2">
+                    <div class="mock-tile">
+                      <span class="dot"></span>
+                      <span class="line"></span>
+                    </div>
+                    <div class="mock-tile accent">
+                      <span class="dot"></span>
+                      <span class="line"></span>
+                    </div>
+                  </div>
+                  <div class="mock-wide-tile"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag">Business</span>
+                <span class="year">2025</span>
+              </div>
+              <h3>NaijaCloud Studio</h3>
+              <p>Multi-section digital agency website with case study highlights, service tiers, and smooth scroll choreography.</p>
+              <div class="project-stack">
+                <span>HTML</span><span>Tailwind</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <button class="link-btn" type="button" data-project="naijacloud">Preview details →</button>
+                <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="muted-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section (Dark Navy Contrast Band) -->
+    <section class="section section-dark" id="process">
+      <div class="container">
+        <div class="section-head light reveal">
+          <span class="eyebrow eyebrow-dark">How I Work</span>
+          <h2>A clear process from idea to live website</h2>
+          <p>No guesswork or endless delays — just steady progress and transparent communication at every step.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card reveal">
+            <span class="step-num">01</span>
+            <h3>Discover</h3>
+            <p>We align on your goals, audience, and the exact pages your website needs to succeed.</p>
+          </div>
+          <div class="process-card reveal">
+            <span class="step-num">02</span>
+            <h3>Design</h3>
+            <p>I shape a clean layout with balanced typography, clear hierarchy, and brand-matched colors.</p>
+          </div>
+          <div class="process-card reveal">
+            <span class="step-num">03</span>
+            <h3>Build</h3>
+            <p>I write fast, responsive, accessible code tested across mobile phones, tablets, and desktops.</p>
+          </div>
+          <div class="process-card reveal">
+            <span class="step-num">04</span>
+            <h3>Launch</h3>
+            <p>Your site is pushed to GitHub and deployed live with smooth handoff and optional ongoing support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-card reveal">
+          <div class="avatar-row">
+            <div class="avatar-monogram" aria-hidden="true">O</div>
+            <div>
+              <h3>Ochuko</h3>
+              <p>Website Developer • Open to Projects</p>
+            </div>
+          </div>
+
+          <div class="profile-metrics">
+            <div>
+              <strong>Mobile-First</strong>
+              <span>Every layout starts clean on small screens</span>
+            </div>
+            <div>
+              <strong>Fast Delivery</strong>
+              <span>Focused scope with steady milestones</span>
+            </div>
+            <div>
+              <strong>Clear Code</strong>
+              <span>Well-structured HTML, CSS &amp; JS</span>
+            </div>
+            <div>
+              <strong>Easy Updates</strong>
+              <span>Ready to host on GitHub Pages</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <span class="eyebrow">About Me</span>
+          <h2>Simple, thoughtful engineering for the modern web.</h2>
+          <p>
+            I’m Ochuko, a website developer who enjoys turning ideas into crisp, dependable websites. Great design isn’t just about looking impressive — it’s about clarity, speed, and making visitors feel confident taking the next step.
+          </p>
+          <p>
+            Whether you need a fresh business site, a sleek product landing page, or a custom frontend interface, I focus on clean visual polish and solid code you can easily grow over time.
+          </p>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">Work with me</a>
+            <button type="button" class="btn btn-outline" id="copyEmailBtn">
+              Copy email
+            </button>
+          </div>
+          <p class="copy-hint" id="copyHint" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Blue CTA Band -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+
+          <div class="cta-copy">
+            <span class="eyebrow eyebrow-blue-band">Let’s build something great</span>
+            <h2>Ready to launch your next website?</h2>
+            <p>
+              Tell me a little about your project and I’ll reply with a clear plan, timeline, and next steps.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:hello@ochuko.dev" class="contact-chip">
+                <span>✉</span> hello@ochuko.dev
+              </a>
+              <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="contact-chip">
+                <span>↗</span> github.com/otuochuko1
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Ada Obi" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Project details</label>
+              <textarea id="message" name="message" rows="3" placeholder="What kind of website do you need?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark btn-full">Send message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="30" height="30" fill="none">
+              <rect width="36" height="36" rx="10" fill="#0357EE"/>
+              <circle cx="17.5" cy="18.5" r="7.5" stroke="#FFFFFF" stroke-width="3.2"/>
+              <circle cx="26" cy="10.5" r="2.8" fill="#6BB1FF"/>
+            </svg>
+          </span>
+          <span class="brand-name">ochuko<span class="brand-dot">.</span></span>
+        </a>
+        <p>Modern website development with crisp design, fast load times, and clean code.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Navigation</h4>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#process">Process</a>
+          <a href="#about">About</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/yourusername" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+          <a href="mailto:hello@ochuko.dev">Email</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Ochuko. All rights reserved.</p>
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">×</button>
+      <span class="tag" id="modalTag">Category</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDescription" class="modal-desc"></p>
+      <div class="modal-highlights">
+        <h4>What was built</h4>
+        <ul id="modalList"></ul>
+      </div>
+      <div class="project-stack" id="modalStack"></div>
+      <div class="modal-actions">
+        <a href="https://github.com/otuochuko1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a>
+        <button type="button" class="btn btn-outline" id="modalDone">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
